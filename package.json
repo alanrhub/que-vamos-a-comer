@@ -5,7 +5,8 @@
   "main": "hello.js",
   "scripts": {
     "test": "vitest",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test:run": "vitest run"
   },
   "repository": {
     "type": "git",

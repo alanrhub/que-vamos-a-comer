@@ -1,12 +1,9 @@
-const people:number = 2;
-const total:number = 0;
-const tip:number = 0;
-
-export const splitEqual = function (total: number, people: number) {
-    if (!(people > 0) || !(total > 0) || !Number.isInteger(people)) {
+export const splitEqual = function (total: number, people: number): number | null {
+    const isValidTotal = Number.isFinite(total) && total > 0;
+    const isValidPeople = Number.isInteger(people) && people > 0;
+    if (!isValidTotal || !isValidPeople) {
         return null;
     }
-    else{
-        return(total/people);
-    }
+    return total/people;
+    
 }
