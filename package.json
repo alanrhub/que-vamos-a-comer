@@ -1,0 +1,28 @@
+{
+  "name": "que-vamos-a-comer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "hello.js",
+  "scripts": {
+    "test": "vitest",
+    "typecheck": "tsc --noEmit",
+    "test:run": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alanrhub/que-vamos-a-comer.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/alanrhub/que-vamos-a-comer/issues"
+  },
+  "homepage": "https://github.com/alanrhub/que-vamos-a-comer#readme",
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}
