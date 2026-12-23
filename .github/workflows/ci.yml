@@ -1,13 +1,13 @@
 name: CI
 
 on:
-push:
-  branches: [main]
-pull request:
+  push:
+    branches: [main]
+  pull_request:
 
 jobs:
   test:
-    runs-on: ubunt-latest
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
